@@ -1,0 +1,1 @@
+**# API to check whether a given task is open or not, avoiding circular dependent tasks.# **
